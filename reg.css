@@ -15,7 +15,7 @@ body{
     color: white;
     position: fixed;
     width: 100%;
-    box-shadow: 0px 0px 8px  #d1fb28;
+    box-shadow: 0px 0px 8px  #62f8f8;
     
 }
 
@@ -115,7 +115,7 @@ a:last-child:hover{
 }
 
 .card:hover{
-    background-color: #e0e2e2;
+    background-color: #62f8f8;
 }
 
 .table-container{
