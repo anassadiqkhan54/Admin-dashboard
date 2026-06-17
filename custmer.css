@@ -1,0 +1,46 @@
+
+.table-container{
+  background-color: white;
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 9px rgba(0,0,0,0.5);
+}
+table h2{
+  margin-bottom: 15px;
+}
+
+table{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table tr, table td, table th{
+  border: 1px solid grey;
+  padding: 12px;
+  text-align: left;
+}
+
+table th{
+  background-color: #ecf0f1;
+}
+
+table tr:hover{
+  background-color: #fcf5f5;
+}
+
+table .status-panding{
+  color: rgb(122, 122, 7);
+  font-weight: bold;
+  font-weight: 20px;
+}
+table .status-Complete{
+  color: green;
+  font-weight: bold;
+  font-weight: 20px;
+}
+table .status-cencel{
+  color: red;
+  font-weight: bold;
+  font-weight: 20px;
+}
